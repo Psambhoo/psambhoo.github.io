@@ -3,33 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Prasad Sambhoo — writer, policy researcher and UC Davis graduate. Education, experience and selected projects.">
+  <meta name="description" content="Prasad Sambhoo, UC Davis English graduate and policy researcher. Experience in legislative research, legal reporting and technology transfer, with selected projects and publications.">
   <meta name="theme-color" content="#f6f3eb">
-  <title>Home · Prasad Sambhoo</title>
+  <title>Prasad Sambhoo · Portfolio</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script src="./theme.js"></script>
   <link rel="stylesheet" href="./styles.css?v=wide-20261229">
+  <link rel="stylesheet" href="./portfolio.css?v=20261229">
   
 </head>
-<body>
+<body class="professional-portfolio">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="shell masthead">
-    <a href="./index.html" class="wordmark" aria-current="page">Prasad<span class="wordmark-accent">.</span></a>
+    <a href="./index.html" class="wordmark" aria-label="Prasad Sambhoo, portfolio home" aria-current="page">Prasad<span class="wordmark-accent">.</span></a>
     <nav aria-label="Main navigation">
       <a href="./index.html" aria-current="page">Home</a>
       <a href="./writing.html">Writing</a>
-      <a href="./newsletter.html">Newsletter</a>
+      <a href="./index.html#contact">Contact</a>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" hidden></button>
     </nav>
   </header>
   <main class="shell" id="main">
-    <section class="intro profile-intro">
+    <section class="intro profile-intro" aria-labelledby="person-name">
       <div class="profile-copy">
-        <p class="eyebrow">Writer &amp; Policy Researcher</p>
-        <h1>Prasad Sambhoo<span class="wordmark-accent">.</span></h1>
-        <p class="lede">UC Davis English graduate interested in literature, law, technology and public policy.</p>
-        <p>I write about courts and policy, explore how technology intersects with law, and work on fiction.</p>
+        <p class="eyebrow">Policy research · Law · Technology</p>
+        <h1 id="person-name">Prasad Sambhoo<span class="wordmark-accent">.</span></h1>
+        <p class="lede">I research policy, write about the law and explore the ways technology can serve the public.</p>
+        <p class="profile-description">UC Davis English (Creative Writing) graduate. My work spans California legislative tracking, court reporting, and intellectual property research.</p>
+        <div class="hero-actions">
+          <a class="portfolio-button" href="./writing.html">Selected writing <span aria-hidden="true">↗</span></a>
+          <a class="portfolio-secondary" href="#experience-title">Explore experience <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
+      <figure class="profile-figure">
+        <img class="profile-portrait" src="./assets/graduation-portrait.jpg" alt="Prasad Sambhoo in his graduation stole at UC Davis" width="950" height="1428" fetchpriority="high" decoding="async">
+        <figcaption>University of California, Davis · 2026</figcaption>
+      </figure>
     </section>
     <section class="section" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
@@ -141,9 +150,35 @@
             <p>Exploring oversight of automated decision systems.</p>
             <div class="project-tags"><span>AI governance</span><span>Legal research</span></div>
           </summary>
-          <div class="project-detail"><p>Researched California state agency use of automated decision systems, including EDD and CDCR case studies, and analyzed legislation and State Auditor reports to identify regulatory and fiscal accountability gaps.</p></div>
+          <div class="project-detail"><p>Researched California state agency use of automated decision systems, including EDD and CDCR case studies, and analyzed legislation and State Auditor reports to identify regulatory and fiscal accountability gaps.</p><a class="detail-link" href="./writing.html#policy-research">Read the paper and edited excerpt</a></div>
         </details>
       </div>
+    </section>
+    <section class="section featured-work" aria-labelledby="featured-title">
+      <div class="portfolio-section-head">
+        <h2 id="featured-title">Selected writing</h2>
+        <a class="detail-link" href="./writing.html">View all publications <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href="./writing.html#policy-research">
+          <span class="featured-kicker">Policy research · UC Davis</span>
+          <strong>Automated decision systems in California government agencies</strong>
+          <span class="featured-link">Read research <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="featured-card" href="./writing.html#reporting">
+          <span class="featured-kicker">Court reporting · Davis Vanguard</span>
+          <strong>Law, public policy and criminal justice reporting</strong>
+          <span class="featured-link">View reporting <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Let's connect.</h2>
+        <p class="muted">For opportunities, research conversations, or professional inquiries, reach me on LinkedIn.</p>
+      </div>
+      <a class="portfolio-button" href="https://www.linkedin.com/in/prasadsambhoo/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
     </section>
   </main>
   <footer class="shell footer">
@@ -152,3 +187,4 @@
   </footer>
 </body>
 </html>
+
