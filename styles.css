@@ -22,7 +22,7 @@ h1,h2 { font-family: var(--serif); font-weight: 400; line-height: 1.15; letter-s
 h1 { font-size: clamp(2.7rem, 6.8vw, 4.5rem); margin-bottom: 1.4rem; }
 h1 em, .wordmark-accent { color: var(--clay); font-weight: 400; }
 h2 { font-size: 1.65rem; margin-bottom: .6rem; }
-.shell { width: min(740px, calc(100% - 3rem)); margin-inline: auto; }
+.shell { width: min(1440px, calc(100% - clamp(3rem, 10vw, 10rem))); margin-inline: auto; }
 .skip-link { position: absolute; z-index: 20; left: 1rem; top: -6rem; padding: .75rem 1rem; background: var(--accent); color: white; }
 .skip-link:focus { top: 1rem; }
 .masthead { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
@@ -182,3 +182,18 @@ details[open] .expand-icon::after { transform: rotate(0); }
   .project-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .experience-card, .project-card, .expand-icon::after { transition: none; } }
+
+
+/* Use the desktop canvas, while keeping prose readable and mobile uncluttered. */
+@media (min-width: 1050px) {
+  .masthead { padding-block: 1.6rem; }
+  .profile-intro { grid-template-columns: minmax(0, 1fr) 15rem; gap: 3rem; align-items: center; padding-top: clamp(3rem, 5vw, 5.5rem); }
+  .profile-copy { max-width: 48rem; }
+  .profile-copy h1 { font-size: clamp(3.9rem, 5vw, 5rem); }
+  .profile-copy .lede, .profile-copy > p { max-width: 43rem; }
+  .profile-portrait { max-width: 15rem; justify-self: end; }
+  .experience-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+  .experience-card summary { min-height: 5.4rem; padding: 1.1rem 1.15rem; }
+  .project-grid { gap: 1rem; }
+  .article-row { grid-template-columns: 9rem minmax(0, 1fr); }
+}
