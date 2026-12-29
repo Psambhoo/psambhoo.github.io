@@ -124,3 +124,16 @@ nav a[aria-current="page"] { color: var(--ink); border-bottom: 1px solid var(--c
   .masthead { display: block; }
   .masthead nav { margin-top: .65rem; justify-content: space-between; gap: .2rem .7rem; width: 100%; }
 }
+
+/* Resume-style homepage */
+.profile-intro { padding-bottom: 2.3rem; }
+.profile-copy { max-width: 38rem; }
+.resume-list { margin-top: .6rem; }
+.resume-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.25rem; align-items: baseline; padding: 1.2rem 0; border-top: 1px solid var(--line); }
+.resume-row:last-child { padding-bottom: .15rem; }
+.resume-row h3 { font: 400 1.23rem/1.35 var(--serif); color: var(--ink); margin: 0 0 .2rem; }
+.resume-row p { margin: .35rem 0 0; color: var(--soft); font-size: .93rem; line-height: 1.65; }
+.resume-row .resume-role { color: var(--accent); font-weight: 600; margin: 0 0 .3rem; }
+.resume-period { color: var(--soft); font-size: .85rem; line-height: 1.5; }
+.resume-note { color: var(--clay); font-size: .8rem; font-weight: 600; }
+@media (max-width: 600px) { .resume-row { grid-template-columns: 1fr; gap: .35rem; padding: 1rem 0; } .resume-period br { display: none; } .resume-note { margin-left: .4rem; } }
