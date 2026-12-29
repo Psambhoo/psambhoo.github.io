@@ -1,63 +1,28 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Prasad Sambhoo, UC Davis English graduate and policy researcher. Experience in legislative research, legal reporting and technology transfer, with selected projects and publications.">
-  <meta name="theme-color" content="#f6f3eb">
-  <title>Prasad Sambhoo · Portfolio</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=wide-20261229">
-  <link rel="stylesheet" href="./portfolio.css?v=20261229">
-  
-</head>
-<body class="professional-portfolio">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="shell masthead">
-    <a href="./index.html" class="wordmark" aria-label="Prasad Sambhoo, portfolio home" aria-current="page">Prasad<span class="wordmark-accent">.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="./index.html" aria-current="page">Home</a>
-      <a href="./writing.html">Writing</a>
-      <a href="./index.html#contact">Contact</a>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" hidden></button>
-    </nav>
-  </header>
-  <main class="shell" id="main">
-    <section class="intro profile-intro" aria-labelledby="person-name">
-      <div class="profile-copy">
-        <p class="eyebrow">Policy research · Law · Technology</p>
-        <h1 id="person-name">Prasad Sambhoo<span class="wordmark-accent">.</span></h1>
-        <p class="lede">I research policy, write about the law and explore the ways technology can serve the public.</p>
-        <p class="profile-description">UC Davis English (Creative Writing) graduate. My work spans California legislative tracking, court reporting, and intellectual property research.</p>
-        <div class="hero-actions">
-          <a class="portfolio-button" href="./writing.html">Selected writing <span aria-hidden="true">↗</span></a>
-          <a class="portfolio-secondary" href="#experience-title">Explore experience <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <figure class="profile-figure">
-        <img class="profile-portrait" src="./assets/graduation-portrait.jpg" alt="Prasad Sambhoo in his graduation stole at UC Davis" width="950" height="1428" fetchpriority="high" decoding="async">
-        <figcaption>University of California, Davis · 2026</figcaption>
-      </figure>
-    </section>
-    <section class="section" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="resume-list">
-        <article class="resume-row">
-          <div class="resume-period">Dec 2026</div>
-          <div><h3>University of California, Davis</h3><p class="resume-role">B.A. in English (Creative Writing)</p></div>
-        </article>
-      </div>
-    </section>
-    <section class="section portfolio-section" aria-labelledby="experience-title">
-      <div class="portfolio-section-head"><h2 id="experience-title">Experience</h2><span class="portfolio-hint">Select a role to read more</span></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prasad Sambhoo, UC Davis graduate and researcher working across law, policy and technology."><meta name="theme-color" content="#fafaf9"><title>Prasad Sambhoo · Portfolio</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><script src="./theme.js"></script><link rel="stylesheet" href="./portfolio-editorial.css"><script defer src="./portfolio-demo.js"></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="shell masthead"><a class="wordmark" href="./index.html" aria-label="Portfolio home">PS<span>.</span></a><nav aria-label="Main navigation"><a href="./index.html#projects">Work</a><a href="./index.html#experience">Experience</a><a href="./writing.html">Writing</a><a href="./index.html#contact">Contact</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" hidden></button></nav></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="person-name">
+<div class="hero-copy"><p class="eyebrow">Davis, California <span class="middot">·</span> UC Davis '26</p><h1 id="person-name">Prasad<br class="hero-break"> Sambhoo<span class="name-period">.</span></h1><p class="hero-statement">At the intersection of<br class="desktop-break"> law, policy &amp; technology.</p><p class="hero-bio">English (Creative Writing) graduate. I turn complex legislation and legal developments into useful research, accessible writing, and practical tools.</p><div class="hero-links"><a class="primary-button" href="./assets/prasad-sambhoo-resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a><a href="https://www.linkedin.com/in/prasadsambhoo/" class="text-button">LinkedIn <span aria-hidden="true">↗</span></a></div></div>
+<figure class="hero-portrait"><img src="./assets/graduation-portrait.jpg" alt="Prasad Sambhoo in his graduation stole at UC Davis" width="950" height="1428"><figcaption>UC Davis · December 2026</figcaption></figure>
+</section>
+<section class="section" id="projects" aria-labelledby="projects-title">
+<div class="section-head"><h2 id="projects-title">Selected work</h2><p class="small">Research, code and published writing</p></div>
+<div class="project-feature">
+<div class="feature-copy"><span class="project-category">01 / DEVELOPMENT</span><h3>Automated<br class="desktop-break"> Legislative Tracker</h3><p>Built a Python workflow that compares official California legislative records with a tracking workbook and produces source-cited updates for human review.</p><p class="meta-line">Python · Legislative data · In development</p><details class="demo-disclosure"><summary>Explore how it works <span aria-hidden="true">+</span></summary><p class="muted">Try two fictional sample records. This is a simplified demonstration, not live legislative data.</p><label for="demo-bill">Example record</label><select id="demo-bill"><option value="mobility">Sample A · Mobility</option><option value="ai">Sample B · AI oversight</option></select><div class="demo-result"><span>Previous</span><strong id="demo-prev">Introduced</strong><span>Update</span><strong id="demo-current">Referred to committee</strong></div><button id="demo-toggle" type="button" aria-expanded="false" aria-controls="demo-log">See change log <span aria-hidden="true">↗</span></button><div id="demo-log" hidden aria-live="polite"><p id="demo-detail">The review report flags a status change. Existing analyst notes remain untouched.</p></div></details></div>
+<div class="feature-visual" aria-hidden="true"><div class="terminal"><div class="terminal-top"><span class="terminal-status"></span><span>legislative tracker</span><span>illustrative workflow</span></div><div class="terminal-body"><p class="terminal-dim">01 / Load official bill data</p><p>Read records</p><p class="terminal-dim">02 / Compare the workbook</p><p>Detect changes <span class="mono-accent">✓</span></p><p class="terminal-dim">03 / Prepare the review copy</p><p>Preserve original <span class="mono-accent">✓</span></p></div><div class="terminal-bottom">Source-cited output &nbsp;<span>Human review</span></div></div></div>
+</div>
+<div class="project-pair">
+<article class="project-item"><a class="project-image paper" href="./writing.html#policy-research" aria-label="Read California AI policy research"><img src="./assets/research-paper.png" alt="First page of Prasad's published policy analysis excerpt"></a><span class="project-category">02 / POLICY RESEARCH</span><h3><a href="./writing.html#policy-research">Automated decisions in California government</a></h3><p>How public agencies use automated decision systems, and where oversight and fiscal accountability may fall short.</p><a class="underlink" href="./writing.html#policy-research">Read the research ↗</a></article>
+<article class="project-item"><a class="project-image press" href="./writing.html#reporting" aria-label="Read published Davis Vanguard court reporting"><div class="press-sheet"><span class="press-label">DAVIS VANGUARD · 2026</span><span class="press-title">Court<br>Watch.</span><span class="press-rule"></span><span class="press-sub">Criminal justice · legal reporting</span></div></a><span class="project-category">03 / JOURNALISM</span><h3><a href="./writing.html#reporting">Court reporting &amp; legal research</a></h3><p>Bylined coverage of criminal proceedings, case research and legal developments for Davis Vanguard.</p><a class="underlink" href="./writing.html#reporting">Read published articles ↗</a></article>
+</div>
+</section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head"><h2 id="experience-title">Experience</h2><span class="portfolio-hint">Select any role for details</span></div>
       <div class="experience-list">
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">Yolo County District Attorney’s Office <span class="badge">Incoming</span></span>
-              <span class="experience-role">Restorative Justice Partnership Intern</span>
-            </div>
+              <span class="experience-role">Restorative Justice Partnership Intern</span></div></div>
             <span class="experience-date">Summer 2027</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -65,10 +30,9 @@
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">UC Davis Technology Transfer Office</span>
-              <span class="experience-role">Technology Transfer Intern · Intellectual Property</span>
-            </div>
+              <span class="experience-role">Technology Transfer Intern · Intellectual Property</span></div></div>
             <span class="experience-date">Nov 2026 – Present</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -76,10 +40,9 @@
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">Davis Vanguard</span>
-              <span class="experience-role">Court Watch Intern</span>
-            </div>
+              <span class="experience-role">Court Watch Intern</span></div></div>
             <span class="experience-date">July 2026 – Present</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -87,10 +50,9 @@
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">All 4 Yolo</span>
-              <span class="experience-role">Policy Lead</span>
-            </div>
+              <span class="experience-role">Policy Lead</span></div></div>
             <span class="experience-date">May 2026 – Dec 2026</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -98,21 +60,19 @@
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">UC Davis Transportation Services</span>
-              <span class="experience-role">Transportation Policy Intern</span>
-            </div>
+              <span class="experience-role">Transportation Policy Intern</span></div></div>
             <span class="experience-date">Jan – Dec 2026</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
-          <div class="experience-detail"><p>Tracked California mobility legislation, analyzed statutory amendments, prepared policy memos and researched disability-parking legislation from 1972 to 2018. Built a Python tool for legislative monitoring.</p><a class="detail-link" href="#projects-title">See the legislative tracker project</a></div>
+          <div class="experience-detail"><p>Tracked California mobility legislation, analyzed statutory amendments, prepared policy memos and researched disability-parking legislation from 1972 to 2018. Built a Python tool for legislative monitoring.</p><a class="detail-link" href="#projects">See the legislative tracker project</a></div>
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">UC Davis Bike TAPS</span>
-              <span class="experience-role">Administrative Support</span>
-            </div>
+              <span class="experience-role">Administrative Support</span></div></div>
             <span class="experience-date">July 2025 – Dec 2026</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -120,10 +80,9 @@
         </details>
         <details class="experience-card">
           <summary>
-            <div class="experience-identity">
+            <div class="experience-identity"><div class="experience-titles">
               <span class="experience-org">Housing Advising for Undergraduate Students</span>
-              <span class="experience-role">Outreach Director</span>
-            </div>
+              <span class="experience-role">Outreach Director</span></div></div>
             <span class="experience-date">Dec 2022 – Sep 2023</span>
             <span class="expand-icon" aria-hidden="true"></span>
           </summary>
@@ -131,60 +90,7 @@
         </details>
       </div>
     </section>
-    <section class="section portfolio-section" aria-labelledby="projects-title">
-      <div class="portfolio-section-head"><h2 id="projects-title">Selected projects</h2><span class="portfolio-hint">Explore the work</span></div>
-      <div class="project-grid">
-        <details class="project-card">
-          <summary>
-            <div class="project-top"><span class="project-date">2026 – Present</span><span class="expand-icon" aria-hidden="true"></span></div>
-            <h3>Automated Legislative Tracker</h3>
-            <p>Making California legislation easier to monitor.</p>
-            <div class="project-tags"><span>Python</span><span>Policy research</span></div>
-          </summary>
-          <div class="project-detail"><p>Built a Python tool to collect bill updates, reconcile them with a tracking workbook and generate source-cited change logs for human review. It preserves manually recorded policy assessments rather than overwriting them.</p></div>
-        </details>
-        <details class="project-card">
-          <summary>
-            <div class="project-top"><span class="project-date">2026</span><span class="expand-icon" aria-hidden="true"></span></div>
-            <h3>California AI Policy Research</h3>
-            <p>Exploring oversight of automated decision systems.</p>
-            <div class="project-tags"><span>AI governance</span><span>Legal research</span></div>
-          </summary>
-          <div class="project-detail"><p>Researched California state agency use of automated decision systems, including EDD and CDCR case studies, and analyzed legislation and State Auditor reports to identify regulatory and fiscal accountability gaps.</p><a class="detail-link" href="./writing.html#policy-research">Read the paper and edited excerpt</a></div>
-        </details>
-      </div>
-    </section>
-    <section class="section featured-work" aria-labelledby="featured-title">
-      <div class="portfolio-section-head">
-        <h2 id="featured-title">Selected writing</h2>
-        <a class="detail-link" href="./writing.html">View all publications <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="featured-grid">
-        <a class="featured-card" href="./writing.html#policy-research">
-          <span class="featured-kicker">Policy research · UC Davis</span>
-          <strong>Automated decision systems in California government agencies</strong>
-          <span class="featured-link">Read research <span aria-hidden="true">↗</span></span>
-        </a>
-        <a class="featured-card" href="./writing.html#reporting">
-          <span class="featured-kicker">Court reporting · Davis Vanguard</span>
-          <strong>Law, public policy and criminal justice reporting</strong>
-          <span class="featured-link">View reporting <span aria-hidden="true">↗</span></span>
-        </a>
-      </div>
-    </section>
-    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="eyebrow">Get in touch</p>
-        <h2 id="contact-title">Let's connect.</h2>
-        <p class="muted">For opportunities, research conversations, or professional inquiries, reach me on LinkedIn.</p>
-      </div>
-      <a class="portfolio-button" href="https://www.linkedin.com/in/prasadsambhoo/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
-    </section>
-  </main>
-  <footer class="shell footer">
-    <span>© Prasad Sambhoo</span>
-    <a href="https://www.linkedin.com/in/prasadsambhoo/">LinkedIn <span aria-hidden="true">↗</span></a>
-  </footer>
-</body>
-</html>
 
+<section class="section lower-section" aria-labelledby="education-title"><div class="section-head"><h2 id="education-title">Education &amp; capabilities</h2></div><div class="education"><h3>University of California, Davis</h3><span>December 2026</span><p>B.A. in English (Creative Writing)</p></div><div class="skills"><div><h3>Law &amp; policy</h3><p>Legislative analysis, statutory research, mobility policy, IP fundamentals</p></div><div><h3>Research &amp; writing</h3><p>Policy memos, legal reporting, case research, editing, source verification</p></div><div><h3>Technology &amp; data</h3><p>Python, spreadsheet automation, data validation, legislative monitoring</p></div></div></section>
+<section class="section contact" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Let's connect.</h2><p>For opportunities and research conversations, reach me on LinkedIn.</p></div><a class="primary-button" href="https://www.linkedin.com/in/prasadsambhoo/">Connect on LinkedIn ↗</a></section>
+</main><footer class="shell footer"><span>© Prasad Sambhoo</span><a href="./writing.html">Writing</a></footer></body></html>
