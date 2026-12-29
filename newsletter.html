@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Letters on a life in progress, by Prasad Sambhoo.">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>Newsletter · Prasad Sambhoo</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./newsletter-config.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a href="./index.html" class="wordmark" >Prasad<span class="wordmark-accent">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./writing.html">Writing</a>
+      <a href="./newsletter.html" aria-current="page">Newsletter</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" hidden></button>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="intro compact">
+      <p class="eyebrow">From my desk</p>
+      <h1>Letters on a life<br class="optional-break"> <em>in progress.</em></h1>
+      <p class="lede">Essays and reflections, from literature and writing to law, technology, and the art of paying attention.</p>
+      <div class="signup">
+        <a id="subscribe-link" class="button" href="#" hidden>Subscribe by email <span aria-hidden="true">↗</span></a>
+        <p id="signup-pending" class="pending"><span class="dot" aria-hidden="true"></span> Sign-ups opening soon</p>
+        <p id="signup-note" class="small-note">The mailing list isn't connected yet. No email address is requested or stored here.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="archive-title">
+      <div class="section-heading"><h2 id="archive-title">Past letters</h2><span id="issue-count" class="counter">No issues yet</span></div>
+      <div id="issue-list" class="article-list"><p class="muted empty">The first letter is yet to be published. Future editions will appear here.</p></div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>© Prasad Sambhoo</span>
+    <a href="https://www.linkedin.com/in/prasadsambhoo/">LinkedIn <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
