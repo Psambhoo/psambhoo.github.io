@@ -137,3 +137,8 @@ nav a[aria-current="page"] { color: var(--ink); border-bottom: 1px solid var(--c
 .resume-period { color: var(--soft); font-size: .85rem; line-height: 1.5; }
 .resume-note { color: var(--clay); font-size: .8rem; font-weight: 600; }
 @media (max-width: 600px) { .resume-row { grid-template-columns: 1fr; gap: .35rem; padding: 1rem 0; } .resume-period br { display: none; } .resume-note { margin-left: .4rem; } }
+
+/* Reserved graduation portrait area; ready for the selected photo. */
+@media (min-width: 601px) { .profile-intro { display: grid; grid-template-columns: minmax(0,1fr) 10.5rem; gap: 1.5rem; align-items: start; } .profile-copy h1 { font-size: clamp(2.8rem, 5.2vw, 3.6rem); } }
+.profile-portrait { width: 100%; max-width: 10.5rem; aspect-ratio: 4/5; object-fit: cover; border-radius: .3rem; }
+@media (max-width: 600px) { .profile-portrait { margin-top: 1rem; } }
