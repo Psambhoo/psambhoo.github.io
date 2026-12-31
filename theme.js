@@ -13,7 +13,7 @@
     theme = next;
     root.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = next === "dark" ? "#141518" : "#fafaf9";
+    if (meta) meta.content = next === "dark" ? "#171614" : "#f7f4ee";
     const button = document.getElementById("theme-toggle");
     if (!button) return;
     const dark = next === "dark";
