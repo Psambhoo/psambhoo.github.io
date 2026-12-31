@@ -190,6 +190,14 @@ h1 {
   max-width:36rem;
 }
 
+.hero-seeking {
+  font-size:.95rem;
+  font-weight:600;
+  color:var(--accent);
+  max-width:36rem;
+  margin-top:.9rem;
+}
+
 .hero-links {
   display:flex;
   gap:1.25rem;
