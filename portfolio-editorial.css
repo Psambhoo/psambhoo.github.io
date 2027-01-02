@@ -823,6 +823,47 @@ details[open] .expand-icon:after {
   font-size:.82rem;
 }
 
+/* Topic filters (Writing page) */
+.topic-filters {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+  margin-top:1.1rem;
+}
+
+.filter-button {
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+  min-height:2.5rem;
+  padding:.4rem .9rem;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:transparent;
+  color:var(--soft);
+  font:inherit;
+  font-size:.82rem;
+  cursor:pointer;
+  transition:border-color .15s ease,color .15s ease,background-color .15s ease;
+}
+
+.filter-button:hover {
+  border-color:var(--accent);
+  color:var(--ink);
+}
+
+.filter-button[aria-pressed=true] {
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--paper);
+  font-weight:600;
+}
+
+.filter-count {
+  font-size:.75rem;
+  font-variant-numeric:tabular-nums;
+}
+
 @media(max-width:900px) {
   .hero {
     gap:3rem;
@@ -936,7 +977,7 @@ details[open] .expand-icon:after {
   .project-image {
     transition:none;
   }
-  .article-card {
+  .article-card,.filter-button {
     transition:none;
   }
 }
