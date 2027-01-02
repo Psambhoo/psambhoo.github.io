@@ -802,7 +802,9 @@ details[open] .expand-icon:after {
     max-width:13ch;
   }
   .hero-portrait {
-    max-width:210px;
+    width:100%;
+    max-width:360px;
+    margin-inline:auto;
   }
   .hero-portrait figcaption {
     text-align:left;
